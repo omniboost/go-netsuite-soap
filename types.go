@@ -168,9 +168,10 @@ type Classification struct {
 	InternalID      string `xml:"internalId,attr"`
 	Type            string `xml:"type,attr"`
 	ListAcct        string `xml:"listAcct,attr"`
-	Name            string `xml:"name"`
-	IncludeChildren string `xml:"includeChildren"`
-	IsInactive      string `xml:"isInactive"`
+	Name            string    `xml:"name"`
+	Parent          RecordRef `xml:"parent"`
+	IncludeChildren string    `xml:"includeChildren"`
+	IsInactive      string    `xml:"isInactive"`
 	CustomFieldList struct {
 		CustomFields CustomFields `xml:"customField"`
 	} `xml:"customFieldList"`
